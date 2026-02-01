@@ -20,8 +20,8 @@ pip install -r requirements.txt
 
 - **DLMAIEFSCVAS02_wavelet_decomposition/**
   - wavelet_decomposition.py: Performs a two-level 2D discrete wavelet transform (DWT) on grayscale images using the Haar basis. Visualizes approximation and detail coefficients at each scale, highlighting multi-resolution analysis for feature extraction.
-  - wavelet_denoise.py: Implements wavelet-based image denoising using soft-thresholding, following the approach of Donoho & Johnstone. Estimates noise via the median absolute deviation (MAD) and applies thresholding to wavelet coefficients for effective noise reduction.
-  - fourier_filter.py: Applies a low-pass filter in the frequency domain using the 2D Fourier transform. Visualizes the original image, filtered image, and magnitude spectra before and after filtering. Useful for removing high-frequency noise and analyzing frequency components.
+    - wavelet_denoise.py: Implements wavelet-based image denoising using soft-thresholding, following the approach of Donoho & Johnstone. Estimates noise via the median absolute deviation (MAD) and applies thresholding to wavelet coefficients for effective noise reduction.
+    - fourier_filter.py: Applies a high-pass filter in the frequency domain using the 2D Fourier transform. Visualizes the original image, filtered image, and magnitude spectra before and after filtering. Useful for edge detection and analyzing high-frequency components.
 
 ## Usage
 
