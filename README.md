@@ -1,6 +1,6 @@
-# Wavelet Decomposition and Denoising: Image Processing Examples
+# Wavelet and Fourier Transform: Image Processing Examples
 
-This repository contains two small experimental projects developed for university research and training, focused on advanced image processing techniques for feature extraction and denoising using wavelet transforms. The code is based on foundational methods from digital image processing and statistical signal denoising literature.
+This repository contains three small experimental projects developed for university research and training, focused on advanced image processing techniques for feature extraction, denoising, and frequency domain filtering using wavelet and Fourier transforms. The code is based on foundational methods from digital image processing and statistical signal denoising literature.
 
 ## Technical Specifications
 
@@ -21,6 +21,7 @@ pip install -r requirements.txt
 - **DLMAIEFSCVAS02_wavelet_decomposition/**
   - wavelet_decomposition.py: Performs a two-level 2D discrete wavelet transform (DWT) on grayscale images using the Haar basis. Visualizes approximation and detail coefficients at each scale, highlighting multi-resolution analysis for feature extraction.
   - wavelet_denoise.py: Implements wavelet-based image denoising using soft-thresholding, following the approach of Donoho & Johnstone. Estimates noise via the median absolute deviation (MAD) and applies thresholding to wavelet coefficients for effective noise reduction.
+  - fourier_filter.py: Applies a low-pass filter in the frequency domain using the 2D Fourier transform. Visualizes the original image, filtered image, and magnitude spectra before and after filtering. Useful for removing high-frequency noise and analyzing frequency components.
 
 ## Usage
 
@@ -29,12 +30,13 @@ pip install -r requirements.txt
    ```
    python wavelet_decomposition.py
    python wavelet_denoise.py
+   python fourier_filter.py
    ```
 3. The scripts will display visualizations of the original and processed images.
 
 ## Notes
 
-- These examples are intended for educational and research purposes, illustrating key concepts in wavelet-based image analysis and denoising.
+- These examples are intended for educational and research purposes, illustrating key concepts in wavelet-based and Fourier-based image analysis and denoising.
 - The code is modular and can be adapted for other grayscale images or extended to color/multispectral data.
 
 ## Bibliography
